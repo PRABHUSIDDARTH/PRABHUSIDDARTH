@@ -4,7 +4,7 @@
   <img src="assets/typing.svg" width="100%" alt="AI backend engineer in the making. B.Tech IT, class of 2028. Backends, LLM tooling, realtime." />
 </p>
 
-[Portfolio](https://prabhusiddarth.dev) · [Resume](https://prabhusiddarth.dev/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/prabhu-siddarth-av/) · [Email](mailto:prabhusiddarth37@gmail.com) · [YouTube](https://www.youtube.com/@psthetech)
+[Portfolio](https://www.prabhusiddarth.dev) · [Resume](https://www.prabhusiddarth.dev/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/prabhu-siddarth-av/) · [Email](mailto:prabhusiddarth37@gmail.com) · [YouTube](https://www.youtube.com/@psthetech)
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/PRABHUSIDDARTH/PRABHUSIDDARTH/output/ascii-ghats.svg" width="100%" alt="ASCII night landscape of the Western Ghats; the front ridge is my last year of commits" />

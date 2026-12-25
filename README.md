@@ -15,6 +15,17 @@
 
 **Lab log** · [sidd-ai 1.0.5 on Maven Central](https://repo.maven.apache.org/maven2/io/github/prabhusiddarth/sidd-ai/1.0.5/) · HackerRank Orchestrate, Dec 2026 — **#772 of 4,459 (top 18%)** · SwaraSep is experimental.
 
+### Daily practice
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PRABHUSIDDARTH/PRABHUSIDDARTH/output/github-contribution-grid-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/PRABHUSIDDARTH/PRABHUSIDDARTH/output/github-contribution-grid-snake.svg" width="100%" alt="An animated snake follows my daily GitHub contributions">
+</picture>
+
+<p align="center">
+  <a href="https://leetcode.com/u/psTech/"><img src="https://leetcard.jacoblin.cool/psTech?theme=dark&amp;font=JetBrains%20Mono&amp;border=0&amp;radius=10" width="500" alt="psTech on LeetCode — solved problems by difficulty and global ranking"></a>
+</p>
+
 ---
 
 [Portfolio](https://prabhusiddarth.dev) · [LinkedIn](https://www.linkedin.com/in/prabhu-siddarth-av/) · [GitHub](https://github.com/PRABHUSIDDARTH)

@@ -23,7 +23,15 @@
 </picture>
 
 <p align="center">
-  <a href="https://leetcode.com/u/psTech/"><img src="https://leetcard.jacoblin.cool/psTech?theme=dark&amp;font=JetBrains%20Mono&amp;border=0&amp;radius=10" width="500" alt="psTech on LeetCode — solved problems by difficulty and global ranking"></a>
+  <a href="https://leetcode.com/u/psTech/"><img src="https://leetcard.jacoblin.cool/psTech?theme=dark&amp;font=JetBrains%20Mono&amp;border=0&amp;radius=10&amp;ext=contest" width="500" alt="psTech on LeetCode — solved problems by difficulty, followed by contest rating, global contest rank and rating history"></a>
+</p>
+
+<p align="center">
+  <a href="https://leetcode.com/u/psTech/">
+    <img src="https://assets.leetcode.com/static_assets/others/100_1080_1080.png" width="84" alt="100 Days Badge 2026" title="100 Days Badge 2026">
+    <img src="https://assets.leetcode.com/static_assets/others/50_1080_1080.png" width="84" alt="50 Days Badge 2026" title="50 Days Badge 2026">
+    <img src="https://leetcode.com/static/images/badges/dcc-2026-3.png" width="84" alt="March 2026 LeetCoding Challenge" title="March 2026 LeetCoding Challenge">
+  </a>
 </p>
 
 ---
